@@ -1,0 +1,6 @@
+SERVER LOG ANALYSIS REPORT
+--------------------------
+Total Entries: 8
+INFO: 3
+WARNING: 2
+ERROR: 3

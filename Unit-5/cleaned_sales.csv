@@ -1,0 +1,7 @@
+Product,Quantity,Price,Region,Total_Sales
+Laptop,2.0,50000.0,North,100000.0
+Mobile,5.0,15000.0,South,75000.0
+Tablet,3.0,20000.0,East,60000.0
+Mobile,4.0,15000.0,South,60000.0
+Tablet,3.0,20000.0,West,60000.0
+Laptop,1.0,24000.0,East,24000.0

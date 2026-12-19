@@ -1,0 +1,32 @@
+[
+    {
+        "ID": "1",
+        "Name": "Aryan",
+        "Branch": "AIML",
+        "Marks": "85"
+    },
+    {
+        "ID": "2",
+        "Name": "Rahul",
+        "Branch": "CSE",
+        "Marks": "72"
+    },
+    {
+        "ID": "3",
+        "Name": "Priya",
+        "Branch": "AIML",
+        "Marks": "91"
+    },
+    {
+        "ID": "4",
+        "Name": "Aman",
+        "Branch": "IT",
+        "Marks": "45"
+    },
+    {
+        "ID": "5",
+        "Name": "Neha",
+        "Branch": "CSE",
+        "Marks": "65"
+    }
+]
